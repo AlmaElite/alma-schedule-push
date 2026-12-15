@@ -1,0 +1,4 @@
+node_modules/
+*.json.key
+firebase-admin-key*.json
+.env*
